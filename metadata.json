@@ -1,0 +1,6 @@
+{
+  "name": "POP717 Information Hub",
+  "description": "Independent information hub for POP717 on pop717game.cv covering app guidance, login, registration, games, safety, and platform policies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
